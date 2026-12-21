@@ -1,0 +1,12 @@
+{
+  "name": "midnight-yatai",
+  "displayName": "Midnight Yatai",
+  "description": "Cross-platform obsidian-midnight Japanese dark theme (not pure black) with 4 iconic animated HD pixel-art scenes — Kyoto, Ginzan Onsen, Mt. Fuji, and Shinjuku — plus a built-in UI control panel for auto-rotation on Windows, Linux, and macOS.",
+  "version": "2.2.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Buka panel kontrol Midnight Yatai",
+    "Ganti ke scene Midnight Yatai berikutnya sekarang",
+    "Atur interval auto-rotate wallpaper Midnight Yatai"
+  ]
+}
