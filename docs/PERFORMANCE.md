@@ -56,8 +56,8 @@ Antigravity watches the active theme JSON file on disk. Replacing `themes/midnig
 
 The control panel ships without `node_modules/`. All server logic and the MCP App SDK are pre-bundled into two files:
 
-- `mcp/server.mjs`: `1,006.9 KiB` (includes inline `480x270` WebP `q=82` thumbnails for all 8 scenes; `285.2 KiB` base64 JSON, `162 ms` cold start, `0.0%` idle CPU, `35.6 MB` private memory / `61.3 MB` working set on Node.js 24, where a bare `node.exe` baseline sits around `50.7 MB` RSS).
-- `mcp/control.html`: `244.2 KiB` (bundled Material Design 3 panel UI and MCP App client SDK).
+- `mcp/server.mjs`: `721.7 KiB` (`162 ms` cold start, `0.0%` idle CPU, `35.6 MB` private memory / `61.3 MB` working set on Node.js 24, where a bare `node.exe` baseline sits around `50.7 MB` RSS; tool responses stay around `517 B` because thumbnails live inside the UI bundle).
+- `mcp/control.html`: `697.0 KiB` (bundled Material Design 3 panel UI, MCP App client SDK, and inline `640x360` WebP `q=82` thumbnails for all 8 scenes; `453.1 KiB` base64 JSON, loaded fresh from disk on panel open).
 
 Scheduled scene rotation delegates to the host OS instead of keeping a background timer process alive:
 
