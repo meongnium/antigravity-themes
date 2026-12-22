@@ -112,7 +112,7 @@ In Chat view, `assets/chat-column-scrim.svg` places a horizontal `#070E15` gradi
 
 ## Plugin features and control panel
 
-Midnight Yatai ships an interactive MCP App (`midnight-yatai_ui`) with zero `node_modules/` inside the plugin folder. It runs as a single bundled `server.mjs` (`762.9 KB`) plus `control.html` (`236.5 KB`).
+Midnight Yatai ships an interactive MCP App (`midnight-yatai_ui`) with zero `node_modules/` inside the plugin folder. It runs as a single bundled `server.mjs` (`1,006.9 KiB`) plus `control.html` (`244.2 KiB`).
 
 <p align="center">
   <img src="docs/assets/control-panel.png" alt="Midnight Yatai Side Panel control UI with 2x4 scene grid, Auto-Rotate, and Eco Mode" width="480" />
