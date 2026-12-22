@@ -1,7 +1,7 @@
 {
   "name": "midnight-yatai",
   "displayName": "Midnight Yatai",
-  "description": "Cross-platform obsidian-midnight Japanese dark theme (not pure black) with 8 living 5fps animated pixel-art scenes — Kyoto, Ginzan, Mt. Fuji, Shinjuku, Arashiyama, Hanabi, Kamakura, and Miyajima — plus an interactive Side Panel UI with Eco Mode and auto-rotation.",
+  "description": "Cross-platform obsidian-midnight Japanese dark theme (off-black) with 8 living 5fps animated pixel-art scenes (Kyoto, Ginzan, Mt. Fuji, Shinjuku, Arashiyama, Hanabi, Kamakura, Miyajima), a Material Design 3 Side Panel UI, Eco Mode, and auto-rotation.",
   "version": "3.0.0",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
