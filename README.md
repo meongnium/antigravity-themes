@@ -36,7 +36,7 @@ Kalau sudah clone repo-nya, bisa pilih satu tema:
 
 | Folder (`plugins/`) | Nama Tema | Deskripsi | Scene / Preset |
 | :--- | :--- | :--- | :--- |
-| `midnight-yatai` | **Midnight Yatai** | Dark obsidian-midnight (`#070E15`, bukan pure hitam) dengan tombol pale-gold (`#EEDB8B`) & teks ice-blue (`#84C0E3`) + 4 wallpaper malam Jepang animasi ringan + scrim baca code | **Auto-Rotate** (`Midnight Yatai`) + preset statis: `Midnight Kyoto`, `Midnight Ginzan`, `Midnight Fuji`, `Midnight Shinjuku` |
+| `midnight-yatai` | **Midnight Yatai** | Dark obsidian-midnight (`#070E15`, bukan pure hitam) dengan tombol pale-gold (`#EEDB8B`) & teks ice-blue (`#84C0E3`) + 4 wallpaper malam Jepang **Living 5fps** + **Eco Mode** (`0%` CPU/GPU di Chat) + scrim baca code | **Auto-Rotate** (`Midnight Yatai`) + preset statis: `Midnight Kyoto`, `Midnight Ginzan`, `Midnight Fuji`, `Midnight Shinjuku` |
 
 > Mau lihat daftar tema dari terminal? Jalankan `./install.sh --list` atau `.\install.ps1 -List`.
 
@@ -52,6 +52,7 @@ Kalau sudah clone repo-nya, bisa pilih satu tema:
   - **Tombol `+` di side pane kanan** → pilih **Midnight Yatai**.
 - Di dalam panel kontrol, kamu bisa:
   - Toggle **Auto-Rotate ON / OFF** (0 MB RAM saat idle — pakai Task Scheduler di Windows / `crontab` di Linux).
+  - Toggle **Eco Mode (Static Chat)** (`0%` CPU/GPU upload di Chat dengan gambar statis `q85` super tajam, sementara Home tetap hidup animasi 5fps).
   - Pilih interval rotasi: `5m` · `10m` · `15m` · `30m` · `60m`.
   - Klik kartu **Kyoto / Ginzan / Fuji / Shinjuku** untuk langsung ganti wallpaper, atau klik **Next Scene →**.
   - Klik **Remove Schedule** kalau mau menghapus jadwal otomatis.

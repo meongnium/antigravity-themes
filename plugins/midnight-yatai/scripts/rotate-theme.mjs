@@ -15,20 +15,24 @@ if (!fs.existsSync(THEME_PATH)) {
 const raw = fs.readFileSync(THEME_PATH, "utf8");
 const theme = JSON.parse(raw);
 
-const currentSrc = String(theme?.wallpapers?.home?.src || "");
-const currentIdx = SCENES.findIndex((s) => currentSrc.includes(s));
+const currentHome = String(theme?.wallpapers?.home?.src || "");
+const currentChat = String(theme?.wallpapers?.chat?.src || "");
+const isEco = currentChat.endsWith("chat-static.webp");
+
+const currentIdx = SCENES.findIndex((s) => currentHome.includes(s));
 const nextScene = SCENES[(currentIdx + 1) % SCENES.length];
 
+const chatName = isEco ? "chat-static.webp" : "chat.webp";
 const homeFile = path.join(PLUGIN_ROOT, "assets", "scenes", nextScene, "home.webp");
-const chatFile = path.join(PLUGIN_ROOT, "assets", "scenes", nextScene, "chat.webp");
+const chatFile = path.join(PLUGIN_ROOT, "assets", "scenes", nextScene, chatName);
 
 if (!fs.existsSync(homeFile) || !fs.existsSync(chatFile)) {
   process.exit(1);
 }
 
 theme.wallpapers.home.src = `assets/scenes/${nextScene}/home.webp`;
-theme.wallpapers.chat.src = `assets/scenes/${nextScene}/chat.webp`;
+theme.wallpapers.chat.src = `assets/scenes/${nextScene}/${chatName}`;
 
 // In-place UTF-8 (no BOM) write so watchers see only MODIFIED, never REMOVED.
 fs.writeFileSync(THEME_PATH, JSON.stringify(theme, null, 2) + "\n", "utf8");
-console.log(`Rotated Midnight Yatai -> ${nextScene}`);
+console.log(`Rotated Midnight Yatai -> ${nextScene} (${isEco ? "eco-static" : "living-5fps"})`);
