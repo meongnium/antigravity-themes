@@ -6,7 +6,16 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const PLUGIN_ROOT = path.resolve(__dirname, "..");
 const THEME_PATH = path.join(PLUGIN_ROOT, "themes", "midnight-yatai.json");
-const SCENES = ["01-kyoto", "02-ginzan", "03-fuji", "04-shinjuku"];
+const SCENES = [
+  "01-kyoto",
+  "02-ginzan",
+  "03-fuji",
+  "04-shinjuku",
+  "05-arashiyama",
+  "06-hanabi",
+  "07-kamakura",
+  "08-miyajima",
+];
 
 if (!fs.existsSync(THEME_PATH)) {
   process.exit(1);

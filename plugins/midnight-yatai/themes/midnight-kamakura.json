@@ -1,0 +1,62 @@
+{
+  "id": "midnight-kamakura",
+  "label": "Midnight Kamakura",
+  "mode": "dark",
+  "seeds": {
+    "background": "#070E15",
+    "foreground": "#E2ECF2",
+    "primary": "#EEDB8B",
+    "primaryForeground": "#070E15",
+    "codeForeground": "#84C0E3",
+    "sidebar": "#050A10",
+    "card": "#0C1722",
+    "homeGlow": "#EEDB8B1A",
+    "border": "#84C0E31A",
+    "cardBorder": "#EEDB8B22",
+    "link": "#80BDE2",
+    "success": "#6EC4A0",
+    "warning": "#EBAE5E",
+    "error": "#E67666",
+    "sidebarStrong": "#03070C",
+    "cardStrong": "#101E2C",
+    "borderStrong": "#84C0E338",
+    "cardBorderStrong": "#EEDB8B48"
+  },
+  "syntax": {
+    "comment": "#5F7E94",
+    "punctuation": "#7D9BB0",
+    "property": "#80BDE2",
+    "deleted": "#E67666",
+    "inserted": "#6EC4A0",
+    "tag": "#EA8372",
+    "constant": "#EBAE5E",
+    "number": "#EBAE5E",
+    "string": "#82CA9F",
+    "attrName": "#EEDB8B",
+    "builtin": "#72C1CE",
+    "operator": "#9FBBD0",
+    "variable": "#E2ECF2",
+    "attrValue": "#82CA9F",
+    "keyword": "#BA9FF0",
+    "function": "#EEDB8B",
+    "className": "#ECC072",
+    "regex": "#72C1CE"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/scenes/07-kamakura/home.webp",
+      "rendering": "pixelated",
+      "opacity": 0.98
+    },
+    "chat": {
+      "src": "assets/scenes/07-kamakura/chat.webp",
+      "rendering": "pixelated",
+      "opacity": 0.94
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-scrim.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
