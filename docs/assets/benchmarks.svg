@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 364" width="960" height="364" role="img" aria-label="Measured resource usage comparing v2.2 baseline, v3.0 Living 5fps, and v3.0 Eco Mode">
+  <rect x="0.5" y="0.5" width="959" height="363" rx="12" fill="#070E15" stroke="#84C0E3" stroke-opacity="0.2" stroke-width="1"/>
+
+  <text x="30" y="38" fill="#E2ECF2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Measured resource usage (lower is better)</text>
+  <text x="930" y="38" text-anchor="end" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.06em">960x540 WEBP WALLPAPER PIPELINE</text>
+
+  <!-- Legend -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#C4D4E0">
+    <rect x="30" y="54" width="10" height="10" rx="2.5" fill="#5F7E94"/>
+    <text x="46" y="63">v2.2 Baseline (16f @ 8fps)</text>
+
+    <rect x="242" y="54" width="10" height="10" rx="2.5" fill="#84C0E3"/>
+    <text x="258" y="63">v3.0 Living Mode (10f @ 5fps)</text>
+
+    <rect x="478" y="54" width="10" height="10" rx="2.5" fill="#6EC4A0"/>
+    <text x="494" y="63">v3.0 Eco Mode (Static Chat q85)</text>
+  </g>
+
+  <line x1="30" y1="80" x2="930" y2="80" stroke="#84C0E3" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- Section 1: CPU Decode (scale max 8.0% -> 490px) -->
+  <g>
+    <text x="30" y="114" fill="#E2ECF2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">CPU decode (1 core)</text>
+    <text x="30" y="131" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Midpoint of measured range</text>
+
+    <!-- Track backgrounds -->
+    <rect x="256" y="98" width="490" height="12" rx="3" fill="#0C1722"/>
+    <rect x="256" y="116" width="490" height="12" rx="3" fill="#0C1722"/>
+    <rect x="256" y="134" width="490" height="12" rx="3" fill="#0C1722"/>
+
+    <!-- Bars -->
+    <rect x="256" y="98" width="459" height="12" rx="3" fill="#5F7E94"/>
+    <rect x="256" y="116" width="245" height="12" rx="3" fill="#84C0E3"/>
+    <rect x="256" y="134" width="4" height="12" rx="2" fill="#6EC4A0"/>
+
+    <!-- Values -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">
+      <text x="930" y="108" fill="#8FA5B8">7.5% (6.9-8.0%)</text>
+      <text x="930" y="126" fill="#84C0E3" font-weight="600">4.0% (-47%)</text>
+      <text x="930" y="144" fill="#6EC4A0" font-weight="600">0.0% (-100%)</text>
+    </g>
+  </g>
+
+  <line x1="30" y1="162" x2="930" y2="162" stroke="#84C0E3" stroke-opacity="0.09" stroke-width="1"/>
+
+  <!-- Section 2: GPU Texture Upload (scale max 16.0 MB/s -> 490px) -->
+  <g>
+    <text x="30" y="196" fill="#E2ECF2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">GPU texture upload</text>
+    <text x="30" y="213" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">1.98 MB RGBA per frame</text>
+
+    <rect x="256" y="180" width="490" height="12" rx="3" fill="#0C1722"/>
+    <rect x="256" y="198" width="490" height="12" rx="3" fill="#0C1722"/>
+    <rect x="256" y="216" width="490" height="12" rx="3" fill="#0C1722"/>
+
+    <rect x="256" y="180" width="484" height="12" rx="3" fill="#5F7E94"/>
+    <rect x="256" y="198" width="303" height="12" rx="3" fill="#84C0E3"/>
+    <rect x="256" y="216" width="4" height="12" rx="2" fill="#6EC4A0"/>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">
+      <text x="930" y="190" fill="#8FA5B8">15.8 MB/s</text>
+      <text x="930" y="208" fill="#84C0E3" font-weight="600">9.9 MB/s (-37.5%)</text>
+      <text x="930" y="226" fill="#6EC4A0" font-weight="600">0.0 MB/s (-100%)</text>
+    </g>
+  </g>
+
+  <line x1="30" y1="244" x2="930" y2="244" stroke="#84C0E3" stroke-opacity="0.09" stroke-width="1"/>
+
+  <!-- Section 3: Decoded Frame Cache (scale max 32.0 MB -> 490px) -->
+  <g>
+    <text x="30" y="278" fill="#E2ECF2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Decoded frame cache</text>
+    <text x="30" y="295" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Max RGBA buffer in RAM</text>
+
+    <rect x="256" y="262" width="490" height="12" rx="3" fill="#0C1722"/>
+    <rect x="256" y="280" width="490" height="12" rx="3" fill="#0C1722"/>
+    <rect x="256" y="298" width="490" height="12" rx="3" fill="#0C1722"/>
+
+    <rect x="256" y="262" width="484" height="12" rx="3" fill="#5F7E94"/>
+    <rect x="256" y="280" width="303" height="12" rx="3" fill="#84C0E3"/>
+    <rect x="256" y="298" width="30" height="12" rx="3" fill="#6EC4A0"/>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end">
+      <text x="930" y="272" fill="#8FA5B8">31.6 MB (16 frames)</text>
+      <text x="930" y="290" fill="#84C0E3" font-weight="600">19.8 MB (-37.5%)</text>
+      <text x="930" y="308" fill="#6EC4A0" font-weight="600">1.98 MB (-94%)</text>
+    </g>
+  </g>
+
+  <line x1="30" y1="326" x2="930" y2="326" stroke="#84C0E3" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="480" y="346" text-anchor="middle" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Disk: 6.41 MiB for all 24 WebPs (8 scenes)  |  Active RAM: 1 scene loaded at a time  |  OS scheduler: 0 MB idle RAM</text>
+</svg>

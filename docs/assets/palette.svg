@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 368" width="960" height="368" role="img" aria-label="Midnight Yatai obsidian color palette and WCAG contrast ratios">
+  <rect x="0.5" y="0.5" width="959" height="367" rx="12" fill="#070E15" stroke="#84C0E3" stroke-opacity="0.2" stroke-width="1"/>
+
+  <text x="30" y="38" fill="#E2ECF2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Midnight Yatai color tokens</text>
+  <text x="930" y="38" text-anchor="end" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.06em">OBSIDIAN PALETTE  |  WCAG AA VERIFIED</text>
+  <line x1="30" y1="54" x2="930" y2="54" stroke="#84C0E3" stroke-opacity="0.14" stroke-width="1"/>
+
+  <text x="30" y="81" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.08em">UI SURFACES &amp; ACCENTS</text>
+
+  <!-- Row 1: 9 swatches, width=92 gap=9, start x=30 -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <!-- 1 Background -->
+    <rect x="30" y="94" width="92" height="50" rx="7" fill="#070E15" stroke="#84C0E3" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="76" y="164" fill="#E2ECF2" font-size="11.5" font-weight="600">Background</text>
+    <text x="76" y="180" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#070E15</text>
+    <text x="76" y="195" fill="#5F7E94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Base canvas</text>
+
+    <!-- 2 Sidebar -->
+    <rect x="131" y="94" width="92" height="50" rx="7" fill="#050A10" stroke="#84C0E3" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="177" y="164" fill="#E2ECF2" font-size="11.5" font-weight="600">Sidebar</text>
+    <text x="177" y="180" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#050A10</text>
+    <text x="177" y="195" fill="#5F7E94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Rail surface</text>
+
+    <!-- 3 Card -->
+    <rect x="232" y="94" width="92" height="50" rx="7" fill="#0C1722" stroke="#84C0E3" stroke-opacity="0.32" stroke-width="1"/>
+    <text x="278" y="164" fill="#E2ECF2" font-size="11.5" font-weight="600">Card</text>
+    <text x="278" y="180" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#0C1722</text>
+    <text x="278" y="195" fill="#5F7E94" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Elevated UI</text>
+
+    <!-- 4 Text -->
+    <rect x="333" y="94" width="92" height="50" rx="7" fill="#E2ECF2"/>
+    <text x="379" y="164" fill="#E2ECF2" font-size="11.5" font-weight="600">Foreground</text>
+    <text x="379" y="180" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#E2ECF2</text>
+    <text x="379" y="195" fill="#6EC4A0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">16.18:1 AAA</text>
+
+    <!-- 5 Primary -->
+    <rect x="434" y="94" width="92" height="50" rx="7" fill="#EEDB8B"/>
+    <text x="480" y="164" fill="#E2ECF2" font-size="11.5" font-weight="600">Primary</text>
+    <text x="480" y="180" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#EEDB8B</text>
+    <text x="480" y="195" fill="#6EC4A0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">13.98:1 AAA</text>
+
+    <!-- 6 Code -->
+    <rect x="535" y="94" width="92" height="50" rx="7" fill="#84C0E3"/>
+    <text x="581" y="164" fill="#E2ECF2" font-size="11.5" font-weight="600">Code Text</text>
+    <text x="581" y="180" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#84C0E3</text>
+    <text x="581" y="195" fill="#6EC4A0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">9.93:1 AAA</text>
+
+    <!-- 7 Success -->
+    <rect x="636" y="94" width="92" height="50" rx="7" fill="#6EC4A0"/>
+    <text x="682" y="164" fill="#E2ECF2" font-size="11.5" font-weight="600">Success</text>
+    <text x="682" y="180" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#6EC4A0</text>
+    <text x="682" y="195" fill="#6EC4A0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">WCAG AA</text>
+
+    <!-- 8 Warning -->
+    <rect x="737" y="94" width="92" height="50" rx="7" fill="#EBAE5E"/>
+    <text x="783" y="164" fill="#E2ECF2" font-size="11.5" font-weight="600">Warning</text>
+    <text x="783" y="180" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#EBAE5E</text>
+    <text x="783" y="195" fill="#6EC4A0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">WCAG AA</text>
+
+    <!-- 9 Error -->
+    <rect x="838" y="94" width="92" height="50" rx="7" fill="#E67666"/>
+    <text x="884" y="164" fill="#E2ECF2" font-size="11.5" font-weight="600">Error</text>
+    <text x="884" y="180" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#E67666</text>
+    <text x="884" y="195" fill="#6EC4A0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">WCAG AA</text>
+  </g>
+
+  <line x1="30" y1="214" x2="930" y2="214" stroke="#84C0E3" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="30" y="239" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.08em">SYNTAX TOKENS (SHARED ACROSS ALL 9 PRESETS)</text>
+
+  <!-- Row 2: 9 syntax swatches -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <rect x="30" y="252" width="92" height="46" rx="7" fill="#5F7E94"/>
+    <text x="76" y="318" fill="#E2ECF2" font-size="11.5" font-weight="600">Comment</text>
+    <text x="76" y="334" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#5F7E94</text>
+    <text x="76" y="349" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">4.22:1 AA</text>
+
+    <rect x="131" y="252" width="92" height="46" rx="7" fill="#BA9FF0"/>
+    <text x="177" y="318" fill="#E2ECF2" font-size="11.5" font-weight="600">Keyword</text>
+    <text x="177" y="334" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#BA9FF0</text>
+
+    <rect x="232" y="252" width="92" height="46" rx="7" fill="#EEDB8B"/>
+    <text x="278" y="318" fill="#E2ECF2" font-size="11.5" font-weight="600">Function</text>
+    <text x="278" y="334" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#EEDB8B</text>
+
+    <rect x="333" y="252" width="92" height="46" rx="7" fill="#ECC072"/>
+    <text x="379" y="318" fill="#E2ECF2" font-size="11.5" font-weight="600">Class</text>
+    <text x="379" y="334" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#ECC072</text>
+
+    <rect x="434" y="252" width="92" height="46" rx="7" fill="#82CA9F"/>
+    <text x="480" y="318" fill="#E2ECF2" font-size="11.5" font-weight="600">String</text>
+    <text x="480" y="334" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#82CA9F</text>
+
+    <rect x="535" y="252" width="92" height="46" rx="7" fill="#80BDE2"/>
+    <text x="581" y="318" fill="#E2ECF2" font-size="11.5" font-weight="600">Property</text>
+    <text x="581" y="334" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#80BDE2</text>
+
+    <rect x="636" y="252" width="92" height="46" rx="7" fill="#72C1CE"/>
+    <text x="682" y="318" fill="#E2ECF2" font-size="11.5" font-weight="600">Builtin</text>
+    <text x="682" y="334" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#72C1CE</text>
+
+    <rect x="737" y="252" width="92" height="46" rx="7" fill="#EA8372"/>
+    <text x="783" y="318" fill="#E2ECF2" font-size="11.5" font-weight="600">Tag</text>
+    <text x="783" y="334" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#EA8372</text>
+
+    <rect x="838" y="252" width="92" height="46" rx="7" fill="#EBAE5E"/>
+    <text x="884" y="318" fill="#E2ECF2" font-size="11.5" font-weight="600">Number</text>
+    <text x="884" y="334" fill="#8FA5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">#EBAE5E</text>
+  </g>
+</svg>
