@@ -1,8 +1,13 @@
 {
   "mcpServers": {
-    "midnight-yatai-controls": {
+    "ui": {
       "command": "node",
-      "args": ["${PLUGIN_ROOT}/mcp/server.mjs"]
+      "args": ["${PLUGIN_ROOT}/mcp/server.mjs"],
+      "tools": {
+        "open_panel": {
+          "eager": true
+        }
+      }
     }
   }
 }

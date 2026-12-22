@@ -2,7 +2,7 @@
   "name": "midnight-yatai",
   "displayName": "Midnight Yatai",
   "description": "Cross-platform obsidian-midnight Japanese dark theme (not pure black) with 4 living 5fps animated pixel-art scenes — Kyoto, Ginzan Onsen, Mt. Fuji, and Shinjuku — plus an interactive UI control panel with Eco Mode (static Chat) and auto-rotation.",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Buka panel kontrol Midnight Yatai",
